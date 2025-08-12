@@ -1,4 +1,8 @@
-﻿:root {
+﻿* {
+    padding: 0;
+    margin: 0;
+}
+:root {
     font-family: "Alice", serif;
     font-weight: 400;
     font-style: normal;
@@ -9,7 +13,7 @@
 body {
     background-image: url(Assets/bg-image.jpg);
     background-repeat: no-repeat;
-    background-color:#572834
+    background-size: cover;
 }
 
 #page {
@@ -19,6 +23,19 @@ body {
     background-color: #F0E8C2;
     border-radius: 24px;
     margin: 48px auto;
+}
+
+main {
+    padding: 24px;
+}
+
+#about p + p {
+    margin-top: 12px;
+} 
+
+
+section + section {
+    margin-top: 24px;
 }
 
 img {
@@ -32,8 +49,25 @@ h1 {
 
 h2 {
     font-size: 24px;
+    color: #291B1A;
 }
 
 h1,h2 {
-    color: #291B1A;
+    margin-bottom: 4px;
+}
+
+ul {
+    margin-top: 12px;
+    padding-left: 24px;
+
+}
+
+p {
+    margin-top: 12px;
+}
+
+footer {
+    margin: 0 auto;
+    text-align: center;
+    color: black;
 }
